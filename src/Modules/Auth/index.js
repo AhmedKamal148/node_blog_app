@@ -1,0 +1,1 @@
+export {default as AuthRouter} from "./Routes/api.js";
